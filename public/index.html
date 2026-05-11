@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Тамагочі Ruby</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="pet-stage" aria-live="polite">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Ruby Tamagotchi</p>
+            <h1 id="petName">Мотя</h1>
+          </div>
+          <span id="statusBadge" class="status-badge">Завантаження</span>
+        </div>
+
+        <div class="pet-scene">
+          <div class="glow"></div>
+          <div id="pet" class="pet" data-mood="calm">
+            <div class="ear left"></div>
+            <div class="ear right"></div>
+            <div class="body">
+              <div id="face" class="face">._.</div>
+              <div class="blush left"></div>
+              <div class="blush right"></div>
+            </div>
+            <div class="shadow"></div>
+          </div>
+        </div>
+
+        <p id="eventText" class="event-text">Підключаємося до Ruby-сервера...</p>
+      </section>
+
+      <aside class="control-panel">
+        <section class="stats" aria-label="Показники улюбленця">
+          <div class="stat-card danger">
+            <div class="stat-row">
+              <span>Голод</span>
+              <strong id="hungerValue">0</strong>
+            </div>
+            <div class="meter">
+              <span id="hungerBar"></span>
+            </div>
+          </div>
+
+          <div class="stat-card energy">
+            <div class="stat-row">
+              <span>Енергія</span>
+              <strong id="energyValue">0</strong>
+            </div>
+            <div class="meter">
+              <span id="energyBar"></span>
+            </div>
+          </div>
+
+          <div class="stat-card mood">
+            <div class="stat-row">
+              <span>Настрій</span>
+              <strong id="moodValue">0</strong>
+            </div>
+            <div class="meter">
+              <span id="moodBar"></span>
+            </div>
+          </div>
+
+          <div class="health-card">
+            <span>Загальний стан</span>
+            <strong id="healthValue">0%</strong>
+          </div>
+        </section>
+
+        <section class="actions" aria-label="Дії">
+          <button type="button" data-action="feed">
+            <span class="icon">🍙</span>
+            <span>Годувати</span>
+          </button>
+          <button type="button" data-action="play">
+            <span class="icon">✦</span>
+            <span>Гратись</span>
+          </button>
+          <button type="button" data-action="sleep">
+            <span class="icon">☾</span>
+            <span>Спати</span>
+          </button>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
